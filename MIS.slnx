@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="MIS.API/MIS.API.csproj" />
+  <Project Path="MIS.Application/MIS.Application.csproj" />
+  <Project Path="MIS.Common/MIS.Common.csproj" />
+  <Project Path="MIS.Domain/MIS.Domain.csproj" />
+  <Project Path="MIS.Infrastructure/MIS.Infrastructure.csproj" />
+</Solution>
